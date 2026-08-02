@@ -1,0 +1,16 @@
+{
+  "responseId": "sample-response-id-0002",
+  "session": "projects/weather-bot/agent/sessions/sample-session",
+  "queryResult": {
+    "queryText": "Please tell me the weather forecast from 2026-08-03 for London",
+    "parameters": {
+      "geo-city": "London",
+      "date": "2026-08-03"
+    },
+    "intent": {
+      "name": "projects/weather-bot/agent/intents/sample-forecast-intent-id",
+      "displayName": "weather.forecast"
+    },
+    "languageCode": "en"
+  }
+}

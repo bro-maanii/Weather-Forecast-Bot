@@ -1,0 +1,40 @@
+{
+  "name": "weather-forecast-bot-webhook",
+  "version": "1.0.0",
+  "description": "Fulfillment webhook REST API for a Dialogflow ES Weather Info & Forecast bot — OpenWeather geocoding + One Call API 3.0 (current weather + up-to-8-day forecast).",
+  "main": "dist/server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "typecheck": "tsc --noEmit",
+    "check:key": "node scripts/check-openweather-key.js",
+    "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\""
+  },
+  "keywords": [
+    "dialogflow",
+    "dialogflow-es",
+    "weather",
+    "openweather",
+    "webhook",
+    "fulfillment",
+    "express",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.14.2",
+    "tsx": "^4.16.2",
+    "typescript": "^5.5.3"
+  }
+}

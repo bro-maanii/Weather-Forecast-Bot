@@ -1,0 +1,15 @@
+{
+  "responseId": "sample-response-id-0001",
+  "session": "projects/weather-bot/agent/sessions/sample-session",
+  "queryResult": {
+    "queryText": "What is the current weather?",
+    "parameters": {
+      "geo-city": "London"
+    },
+    "intent": {
+      "name": "projects/weather-bot/agent/intents/sample-intent-id",
+      "displayName": "weather.current"
+    },
+    "languageCode": "en"
+  }
+}
