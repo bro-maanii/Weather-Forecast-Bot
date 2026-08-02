@@ -1,0 +1,66 @@
+{
+  "id": "edc1d80c-4fa0-41bb-8aee-af6a487f6aec",
+  "name": "weather.forecast",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "weather.forecast",
+      "affectedContexts": [],
+      "parameters": [
+        {
+          "id": "5fe97fc3-28b7-4e45-9e64-467a356e2047",
+          "required": true,
+          "dataType": "@sys.geo-city",
+          "name": "geo-city",
+          "value": "$geo-city",
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": [],
+          "isList": false,
+          "prompts": [
+            {
+              "lang": "en",
+              "value": "Please provide your city."
+            }
+          ]
+        },
+        {
+          "id": "c16ec7ad-ae26-4973-9c99-d6b17887cdbb",
+          "required": false,
+          "dataType": "@sys.date",
+          "name": "date",
+          "value": "$date",
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": [],
+          "isList": false,
+          "prompts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "condition": "",
+          "speech": [
+            "I couldn't reach the weather service just now. Please try again in a moment."
+          ]
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

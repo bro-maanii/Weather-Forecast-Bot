@@ -1,0 +1,36 @@
+{
+  "id": "19cc1b7d-6b6d-4bd7-bbf7-824819c14b8e",
+  "name": "Default Fallback Intent",
+  "auto": false,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "input.unknown",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "condition": "",
+          "speech": [
+            "I didn't catch that. I can tell you the current weather in a city, or the forecast for up to the next 8 days.",
+            "Sorry, I only handle weather. Try \"What is the current weather?\" or \"Please tell me the weather forecast from Friday for Lahore\".",
+            "I'm not sure I understood. Ask me something like \"weather in Karachi\" or \"forecast for London tomorrow\"."
+          ]
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": true,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

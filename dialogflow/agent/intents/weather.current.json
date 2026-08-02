@@ -1,0 +1,53 @@
+{
+  "id": "7d1e5b94-1eed-4938-b8fb-533619749edd",
+  "name": "weather.current",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "weather.current",
+      "affectedContexts": [],
+      "parameters": [
+        {
+          "id": "54b3b01d-bbef-4e1f-971d-b57286f9a504",
+          "required": true,
+          "dataType": "@sys.geo-city",
+          "name": "geo-city",
+          "value": "$geo-city",
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": [],
+          "isList": false,
+          "prompts": [
+            {
+              "lang": "en",
+              "value": "Please provide your city."
+            }
+          ]
+        }
+      ],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "condition": "",
+          "speech": [
+            "I couldn't reach the weather service just now. Please try again in a moment."
+          ]
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

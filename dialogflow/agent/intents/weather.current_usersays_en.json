@@ -1,0 +1,174 @@
+[
+  {
+    "id": "9666130d-9bf8-4db8-93b5-01ba1aa243bf",
+    "data": [
+      {
+        "text": "What is the current weather?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "fd1ea653-ac4c-41b6-a078-fc10d8b62de9",
+    "data": [
+      {
+        "text": "My City is ",
+        "userDefined": false
+      },
+      {
+        "text": "Lahore",
+        "alias": "geo-city",
+        "meta": "@sys.geo-city",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "76d993a7-95b8-4651-bbd1-cc9465df2a77",
+    "data": [
+      {
+        "text": "what is the weather in ",
+        "userDefined": false
+      },
+      {
+        "text": "London",
+        "alias": "geo-city",
+        "meta": "@sys.geo-city",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "ab11b779-a7e9-40f8-b222-2eed8c7db8e6",
+    "data": [
+      {
+        "text": "weather in ",
+        "userDefined": false
+      },
+      {
+        "text": "Karachi",
+        "alias": "geo-city",
+        "meta": "@sys.geo-city",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "16f34736-61db-4d3c-9bae-6f6f7cba0963",
+    "data": [
+      {
+        "text": "how is the weather in ",
+        "userDefined": false
+      },
+      {
+        "text": "Dubai",
+        "alias": "geo-city",
+        "meta": "@sys.geo-city",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "ee9e8a75-cf86-4717-b060-adadc4d9a81b",
+    "data": [
+      {
+        "text": "current weather for ",
+        "userDefined": false
+      },
+      {
+        "text": "Islamabad",
+        "alias": "geo-city",
+        "meta": "@sys.geo-city",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "78306be7-fe23-4d66-8ee1-9d62d7fffaf6",
+    "data": [
+      {
+        "text": "tell me the current weather",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "7084cb9e-aef5-4d68-b293-c0ad471114bd",
+    "data": [
+      {
+        "text": "what is it like outside in ",
+        "userDefined": false
+      },
+      {
+        "text": "New York",
+        "alias": "geo-city",
+        "meta": "@sys.geo-city",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "ec85fad4-ed3d-4cfb-8fa7-0f6d3a453e1c",
+    "data": [
+      {
+        "text": "is it raining in ",
+        "userDefined": false
+      },
+      {
+        "text": "Tokyo",
+        "alias": "geo-city",
+        "meta": "@sys.geo-city",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "37e12abc-09e8-499f-b922-22b077801ed0",
+    "data": [
+      {
+        "text": "current weather",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  }
+]
